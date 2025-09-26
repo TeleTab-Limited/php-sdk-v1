@@ -54,7 +54,8 @@ final class PaymentMethod extends Enum
     const PAYMENT_METHOD_MULTIBANCO = "multibanco";
     const PAYMENT_METHOD_BNCR = "bncr";
     const PAYMENT_METHOD_MBWAY = "mbway";
-
+    const PAYMENT_METHOD_CC_TOKEN = "cc_token";
+    
     /**
      * @throws PaymentMethodException
      */
